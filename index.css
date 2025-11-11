@@ -1,0 +1,270 @@
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+:root {
+  --error-red: #f73131;
+  --error-bg: #fcebeb;
+  --bg-top: #6943FF;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Mozilla Text", sans-serif;
+
+}
+
+#container-main {
+    background: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    width: 560px;
+}
+
+#container-top {
+    background: var(--bg-top);
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
+    padding: 40px 32px 16px 32px;
+    box-sizing: border-box;
+    gap: 24px;
+}
+
+h1 {
+    color: white;
+    size: 20px;
+    margin: 0;
+    font-weight: 400;
+    font-family: "Mozilla Headline", sans-serif;
+}
+
+#input-box {
+    border: 1px solid white;
+    border-radius: 8px;
+    box-sizing: border-box;
+    width: 148px;
+    background-color: transparent;
+    color: white;
+    min-height: 64px;
+    margin: 0;
+    font-family: 'Mozilla Text', sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    text-align: center;
+}
+
+#convert-btn {
+    margin: 0;
+    height: 50px;
+    width: 150px;
+    border: none;
+    border-radius: 4px;
+    background-color: white;
+    font-family: 'Mozilla Text', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #323232;
+}
+
+.error-message {
+    margin: 0;
+}
+
+.error-message.has-error {
+    display: flex;
+    align-items: center;
+    background-color: var(--error-bg);
+    padding: 4px 8px;
+    color: var(--error-red);
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+
+#container-bottom {
+    padding: 48px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.conversions {
+    background-color: white;
+    height: 120px;
+    width: 100%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+
+h3 {
+    margin: 4px 0;
+    font-style: normal;
+    font-weight: 400;
+}
+
+p {
+    margin: 0;
+}
+
+.titles {
+    font-family: 'Mozilla Text', sans-serif;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #37188c;
+}
+
+.converted-value {
+    font-weight: 700;
+}
+
+
+
+//Font styles below
+.barlow-thin {
+  font-family: "Barlow", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.barlow-extralight {
+  font-family: "Barlow", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.barlow-light {
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.barlow-regular {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.barlow-medium {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.barlow-semibold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.barlow-bold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.barlow-extrabold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.barlow-black {
+  font-family: "Barlow", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.barlow-thin-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.barlow-extralight-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.barlow-light-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.barlow-regular-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.barlow-medium-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.barlow-semibold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.barlow-bold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.barlow-extrabold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.barlow-black-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+// <weight>: Use a value from 200 to 700
+// <uniquifier>: Use a unique and descriptive class name
+
+.mozilla-headline-titles {
+  font-family: "Mozilla Headline", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+// <weight>: Use a value from 200 to 700
+// <uniquifier>: Use a unique and descriptive class name
+
+.mozilla-text-body {
+  font-family: "Mozilla Text", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
